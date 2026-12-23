@@ -1,0 +1,22 @@
+﻿# AWS credentials and environment files
+.aws/
+.env
+.env.*
+*.pem
+*.key
+credentials
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary archives
+*.zip
